@@ -46,6 +46,7 @@ export default function LightingPage() {
                     layoutId={lightbox}
                     src={lightbox} 
                     autoPlay loop controls
+                    onClick={(e) => e.stopPropagation()}
                     transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
                     style={{ boxShadow: "0px 0px 80px 20px rgba(255,255,255,0.2)" }}
                     className="max-w-full max-h-full rounded-lg pointer-events-auto bg-black/50" 
@@ -105,23 +106,15 @@ export default function LightingPage() {
               Final Project
             </h3>
             
-            <motion.div 
-              className="w-full max-w-6xl mx-auto h-full relative cursor-zoom-in flex items-center justify-center"
-              style={{ opacity: lightbox === "/portfolio/light/VE2308-1_TanWeeRou_2308200_FinalProject_v01.mp4" ? 0 : 1 }}
-              onClick={() => setLightbox("/portfolio/light/VE2308-1_TanWeeRou_2308200_FinalProject_v01.mp4")}
-            >
-              <motion.video 
-                layoutId="/portfolio/light/VE2308-1_TanWeeRou_2308200_FinalProject_v01.mp4"
-                whileHover={{ scale: 1.02, boxShadow: "0px 0px 60px 10px rgba(255,255,255,0.15)" }}
-                whileTap={{ scale: 0.98 }}
-                src="/portfolio/light/VE2308-1_TanWeeRou_2308200_FinalProject_v01.mp4"
-                className="w-full h-auto aspect-video object-cover rounded-xl border border-white/10 bg-black shadow-2xl cursor-zoom-in"
-                autoPlay
-                loop
-                muted
-                playsInline
+            <div className="w-full max-w-6xl mx-auto relative aspect-video rounded-xl overflow-hidden border border-white/10 bg-black shadow-2xl">
+              <iframe
+                src="https://www.youtube.com/embed/qK1dGn3sWwU?rel=0"
+                title="Lighting Final Project"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+                className="w-full h-full border-0"
               />
-            </motion.div>
+            </div>
             
             <div className="max-w-3xl mx-auto mt-12 text-center font-light leading-relaxed space-y-8">
               <p className="text-white/50 text-lg">

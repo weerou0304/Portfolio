@@ -66,6 +66,7 @@ export default function Home() {
                     initial={{ opacity: 0, scale: 0.95 }}
                     animate={{ opacity: 1, scale: 1 }}
                     exit={{ opacity: 0, scale: 0.95 }}
+                    onClick={(e) => e.stopPropagation()}
                     transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
                     style={{ boxShadow: "0px 0px 80px 20px rgba(255,255,255,0.2)" }}
                     className="w-full max-w-6xl aspect-video rounded-xl overflow-hidden pointer-events-auto bg-black" 

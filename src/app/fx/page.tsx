@@ -35,6 +35,7 @@ export default function FXPage() {
                   layoutId={lightbox}
                   src={lightbox} 
                   autoPlay loop controls
+                  onClick={(e) => e.stopPropagation()}
                   transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
                   style={{ boxShadow: "0px 0px 80px 20px rgba(255,255,255,0.2)" }}
                   className="max-w-full max-h-full rounded-lg pointer-events-auto bg-black/50" 
